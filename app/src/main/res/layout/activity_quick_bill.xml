@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFF8F0">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="🧾 Quick Bill" android:textSize="22sp" android:textStyle="bold"
+        android:textColor="#4A1B0C" android:paddingBottom="16dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Select Item:" android:textSize="16sp" android:textColor="#3d3d3a"/>
+
+    <Spinner android:id="@+id/spinnerItem"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Select Color:" android:textSize="16sp" android:textColor="#3d3d3a"/>
+
+    <Spinner android:id="@+id/spinnerColor"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Price (₹):" android:textSize="16sp" android:textColor="#3d3d3a"/>
+
+    <EditText android:id="@+id/etPrice"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:inputType="numberDecimal" android:hint="Enter price"
+        android:layout_marginBottom="20dp"/>
+
+    <Button android:id="@+id/btnSaveSale"
+        android:layout_width="match_parent" android:layout_height="60dp"
+        android:text="✅ Save Sale"
+        android:textSize="18sp"
+        android:backgroundTint="#D85A30"
+        android:textColor="#FFFFFF"/>
+
+    <TextView android:id="@+id/tvConfirmation"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="" android:textSize="15sp" android:textColor="#1D9E75"
+        android:gravity="center" android:paddingTop="16dp"/>
+
+</LinearLayout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF5F0"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Expense Tracker"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#D85A30"
+        android:paddingBottom="8dp"
+        android:paddingTop="10dp"/>
+
+    <TextView
+        android:id="@+id/tvTotalSales"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Sales: Rs 0.00"
+        android:textSize="14sp"
+        android:textColor="#FFFFFF"
+        android:padding="8dp"
+        android:background="#1D9E75"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvTotalExpenses"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Expenses: Rs 0.00"
+        android:textSize="14sp"
+        android:textColor="#FFFFFF"
+        android:padding="8dp"
+        android:background="#B71C1C"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etExpenseTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Expense title e.g. Raw materials"
+        android:textColor="#333333"
+        android:backgroundTint="#D85A30"
+        android:inputType="text"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etExpenseAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Amount (Rs)"
+        android:textColor="#333333"
+        android:backgroundTint="#D85A30"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etExpenseCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Category e.g. Materials, Transport"
+        android:textColor="#333333"
+        android:backgroundTint="#D85A30"
+        android:inputType="text"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etExpenseNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Notes (optional)"
+        android:textColor="#333333"
+        android:backgroundTint="#D85A30"
+        android:inputType="text"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnAddExpense"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Add Expense"
+        android:textSize="16sp"
+        android:backgroundTint="#B71C1C"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvNoExpenses"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No expenses added yet!"
+        android:textSize="14sp"
+        android:textColor="#888888"
+        android:gravity="center"
+        android:padding="16dp"
+        android:visibility="gone"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvExpenses"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

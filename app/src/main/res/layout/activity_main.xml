@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvShopName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hasta-Kala Shop"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#D85A30"
+            android:gravity="center"
+            android:paddingTop="16dp"
+            android:paddingBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Micro Sales Analytics"
+            android:textSize="13sp"
+            android:textColor="#BA7517"
+            android:gravity="center"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvTodaySummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Today's sales: loading..."
+            android:textSize="13sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="#D85A30"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnQuickBill"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Quick Bill"
+            android:textSize="16sp"
+            android:backgroundTint="#D85A30"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnBillGeneration"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Bill Generation"
+            android:textSize="16sp"
+            android:backgroundTint="#BF360C"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnBestSeller"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Best Seller Chart"
+            android:textSize="16sp"
+            android:backgroundTint="#1D9E75"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnAdvancedAnalytics"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Advanced Analytics"
+            android:textSize="16sp"
+            android:backgroundTint="#1B5E20"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnStockAlert"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Stock Alert"
+            android:textSize="16sp"
+            android:backgroundTint="#BA7517"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnInventory"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Inventory Management"
+            android:textSize="16sp"
+            android:backgroundTint="#E65100"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnIncomeLog"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Income Log"
+            android:textSize="16sp"
+            android:backgroundTint="#185FA5"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnExpenseTracker"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Expense Tracker"
+            android:textSize="16sp"
+            android:backgroundTint="#B71C1C"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnProductManagement"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Product Management"
+            android:textSize="16sp"
+            android:backgroundTint="#6A1B9A"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnCustomerTracking"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Customer Tracking"
+            android:textSize="16sp"
+            android:backgroundTint="#00838F"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnSalesTarget"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp"
+            android:text="Sales Target"
+            android:textSize="16sp"
+            android:backgroundTint="#F57F17"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="10dp"
+            android:text="Logout"
+            android:textSize="15sp"
+            android:backgroundTint="#B71C1C"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</ScrollView>

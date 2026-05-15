@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Generation"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#D85A30"
+            android:paddingBottom="16dp"
+            android:paddingTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Item:"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:paddingBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerBillItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Color:"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:paddingBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerBillColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etBillCustomer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Customer name (optional)"
+            android:textColor="#333333"
+            android:backgroundTint="#D85A30"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etBillPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price (Rs)"
+            android:textColor="#333333"
+            android:backgroundTint="#D85A30"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etBillQty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quantity (default 1)"
+            android:textColor="#333333"
+            android:backgroundTint="#D85A30"
+            android:inputType="number"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnGenerateBill"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Generate Bill"
+            android:textSize="16sp"
+            android:backgroundTint="#D85A30"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnShareBill"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Share Bill via WhatsApp"
+            android:textSize="16sp"
+            android:backgroundTint="#1D9E75"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvBillPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="13sp"
+            android:textColor="#333333"
+            android:fontFamily="monospace"
+            android:padding="16dp"
+            android:background="#F5F5F5"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
